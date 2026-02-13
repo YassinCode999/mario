@@ -1,0 +1,153 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Press Start 2P', cursive;
+}
+
+
+body {
+  background: #5c94fc; 
+  font-family: 'Press Start 2P', cursive;
+  color: #000;
+}
+
+
+.mario-section {
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;
+  background: #ffffff;
+  border: 6px solid #000;
+  padding: 20px;
+  box-shadow: 6px 6px 0 #000;
+}
+
+
+.health {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.health h1 {
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.health img {
+  width: 24px;
+  height: 24px;
+  image-rendering: pixelated;
+}
+
+.score h1 {
+  font-size: 14px;
+}
+
+#PlayerCoins {
+  color: #fbd000; 
+  margin-left: 8px;
+}
+
+
+hr {
+  margin: 20px 0;
+  border: 2px solid #000;
+}
+
+
+.update-section {
+  margin-top: 20px;
+  padding: 12px;
+  border: 4px solid #000;
+  background: #5c94fc;
+  box-shadow: 4px 4px 0 #000;
+}
+
+.update-section h1 {
+  font-size: 16px;
+  margin-bottom: 14px;
+  text-shadow: 2px 2px 0 #000;
+}
+
+
+.healthUpdate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.healthUpdate span#hp {
+  background: #ff4d4d; 
+  color: #fff;
+  border: 3px solid #000;
+  padding: 8px 12px;
+  font-size: 12px;
+}
+
+.healthUpdate p {
+  background: #fbd000; 
+  color: #000;
+  border: 3px solid #000;
+  padding: 8px 12px;
+  font-size: 12px;
+  margin: 0;
+}
+
+#save,#update,#Load {
+  background: #3cbc28; 
+  border: 3px solid #000;
+  color: #fff;
+  font-family: 'Press Start 2P', cursive;
+  font-size: 12px;
+  padding: 10px 20px;
+  cursor: pointer;
+  text-transform: uppercase;
+  box-shadow: 4px 4px 0 #000;
+  
+}
+
+#save,#update,#Load:hover {
+  background: #2fa31b;
+}
+.buttons{
+   display: flex;
+   width: 100%;
+    justify-content: space-between;
+}
+
+.mario {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.mario img {
+  width: 180px;
+}
+.health .img {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+}
+#Text{
+  margin: 30px;
+  color: black;
+  font-size: 20px;
+}
+
+.accept {
+  color: #2fa31b;
+  margin-left: 30px;
+  cursor: pointer;
+}
+.refuse{
+  color: red;
+  margin-left: 50px;
+  cursor: pointer;
+}
+
